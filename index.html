@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketPulse Stock Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="search-panel">
+            <h1>MarketPulse Stock Tracker</h1>
+            <p class="subtitle">Track real market data and monitor stock performance.</p>
+
+            <form id="stock-form">
+                <label for="symbol">Stock Ticker</label>
+                <input type="text" id="symbol" placeholder="Enter ticker (e.g. AAPL)" required>
+                <button type="submit">Search</button>
+            </form>
+        </div>
+
+        <div class="results-panel">
+            <div class="stock-card">
+                <h2>Stock Overview</h2>
+                <p id="company-name">Company: --</p>
+                <p id="stock-symbol">Symbol: --</p>
+                <p id="stock-price">Price: --</p>
+                <p id="stock-change" class="neutral-change">Change: --</p>
+                <p id="stock-status" class="neutral-status">Status: Waiting for search</p>
+            </div>
+
+            <div class="chart-card">
+                <h2>Price Trend</h2>
+                <canvas id="stockChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
